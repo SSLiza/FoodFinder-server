@@ -11,18 +11,18 @@ export interface UpdateReviewDTO {
 }
 export declare const createReview: (userId: string, data: CreateReviewDTO) => Promise<{
     user: {
-        email: string;
-        id: string;
         name: string;
+        id: string;
+        email: string;
     };
 } & {
     id: string;
-    rating: number;
-    comment: string | null;
-    status: import("@prisma/client").$Enums.ReviewStatus;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    rating: number;
+    comment: string | null;
+    status: import("@prisma/client").$Enums.ReviewStatus;
     userId: string;
     restaurantId: string;
 }>;
@@ -35,24 +35,24 @@ export declare const getReviews: (query: {
     includeDeleted?: boolean;
 }) => Promise<{
     data: ({
-        restaurant: {
-            address: string;
-            id: string;
-            name: string;
-        };
         user: {
-            email: string;
-            id: string;
             name: string;
+            id: string;
+            email: string;
+        };
+        restaurant: {
+            name: string;
+            id: string;
+            address: string;
         };
     } & {
         id: string;
-        rating: number;
-        comment: string | null;
-        status: import("@prisma/client").$Enums.ReviewStatus;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        rating: number;
+        comment: string | null;
+        status: import("@prisma/client").$Enums.ReviewStatus;
         userId: string;
         restaurantId: string;
     })[];
@@ -65,29 +65,29 @@ export declare const getReviews: (query: {
 }>;
 export declare const updateReview: (id: string, userId: string, isAdmin: boolean, data: UpdateReviewDTO) => Promise<{
     user: {
-        email: string;
-        id: string;
         name: string;
+        id: string;
+        email: string;
     };
 } & {
     id: string;
-    rating: number;
-    comment: string | null;
-    status: import("@prisma/client").$Enums.ReviewStatus;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    rating: number;
+    comment: string | null;
+    status: import("@prisma/client").$Enums.ReviewStatus;
     userId: string;
     restaurantId: string;
 }>;
 export declare const deleteReview: (id: string, userId: string, isAdmin: boolean) => Promise<{
     id: string;
-    rating: number;
-    comment: string | null;
-    status: import("@prisma/client").$Enums.ReviewStatus;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    rating: number;
+    comment: string | null;
+    status: import("@prisma/client").$Enums.ReviewStatus;
     userId: string;
     restaurantId: string;
 }>;

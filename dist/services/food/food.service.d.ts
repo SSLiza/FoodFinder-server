@@ -26,39 +26,39 @@ export interface GetFoodsQuery {
 }
 export declare const createFood: (data: CreateFoodDTO) => Promise<{
     restaurant: {
-        categoryId: string;
-        id: string;
         name: string;
+        id: string;
+        categoryId: string;
     };
 } & {
-    id: string;
     name: string;
-    description: string | null;
-    price: number;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
     restaurantId: string;
+    description: string | null;
+    image: string | null;
+    price: number;
 }>;
 export declare const getFoods: (options: GetFoodsQuery) => Promise<{
     data: ({
         restaurant: {
+            name: string;
+            id: string;
             address: string;
             categoryId: string;
-            id: string;
-            name: string;
         };
     } & {
-        id: string;
         name: string;
-        description: string | null;
-        price: number;
-        image: string | null;
+        id: string;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
         restaurantId: string;
+        description: string | null;
+        image: string | null;
+        price: number;
     })[];
     meta: {
         page: number;
@@ -70,80 +70,80 @@ export declare const getFoods: (options: GetFoodsQuery) => Promise<{
 export declare const getFoodById: (id: string, includeDeleted?: boolean) => Promise<{
     restaurant: {
         category: {
-            id: string;
             name: string;
-            description: string | null;
-            image: string | null;
+            id: string;
             isDeleted: boolean;
             createdAt: Date;
             updatedAt: Date;
+            description: string | null;
+            image: string | null;
         };
     } & {
-        id: string;
         name: string;
+        id: string;
+        isDeleted: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        rating: number;
+        status: import("@prisma/client").$Enums.RestaurantStatus;
         description: string | null;
         address: string;
         phone: string | null;
         image: string | null;
-        rating: number;
         totalReviews: number;
         priceRange: string | null;
-        status: import("@prisma/client").$Enums.RestaurantStatus;
-        isDeleted: boolean;
-        createdAt: Date;
-        updatedAt: Date;
         categoryId: string;
         ownerId: string | null;
     };
 } & {
-    id: string;
     name: string;
-    description: string | null;
-    price: number;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
     restaurantId: string;
+    description: string | null;
+    image: string | null;
+    price: number;
 }>;
 export declare const updateFood: (id: string, data: UpdateFoodDTO) => Promise<{
     restaurant: {
-        id: string;
         name: string;
+        id: string;
+        isDeleted: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        rating: number;
+        status: import("@prisma/client").$Enums.RestaurantStatus;
         description: string | null;
         address: string;
         phone: string | null;
         image: string | null;
-        rating: number;
         totalReviews: number;
         priceRange: string | null;
-        status: import("@prisma/client").$Enums.RestaurantStatus;
-        isDeleted: boolean;
-        createdAt: Date;
-        updatedAt: Date;
         categoryId: string;
         ownerId: string | null;
     };
 } & {
-    id: string;
     name: string;
-    description: string | null;
-    price: number;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
     restaurantId: string;
+    description: string | null;
+    image: string | null;
+    price: number;
 }>;
 export declare const deleteFood: (id: string) => Promise<{
-    id: string;
     name: string;
-    description: string | null;
-    price: number;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
     restaurantId: string;
+    description: string | null;
+    image: string | null;
+    price: number;
 }>;
 //# sourceMappingURL=food.service.d.ts.map

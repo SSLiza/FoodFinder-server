@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "tsc",
+    "build": "prisma generate --no-engine && tsc",
     "start": "node dist/server.js",
     "prisma:format": "prisma format",
     "prisma:generate": "prisma generate",
@@ -38,6 +38,9 @@
     "@types/node": "^26.2.0",
     "prisma": "^6.19.3",
     "tsx": "^4.23.11",
-    "typescript": "^7.0.2"
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": "20.x"
   }
 }

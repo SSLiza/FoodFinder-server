@@ -1,45 +1,45 @@
 import { Role } from "@prisma/client";
 export declare const getUsers: (includeDeleted?: boolean) => Promise<{
+    name: string;
+    id: string;
+    email: string;
+    role: import("@prisma/client").$Enums.Role;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
     _count: {
+        reviews: number;
         favorites: number;
         restaurants: number;
-        reviews: number;
     };
-    createdAt: Date;
-    email: string;
-    id: string;
-    isDeleted: boolean;
-    name: string;
-    role: import("@prisma/client").$Enums.Role;
-    updatedAt: Date;
 }[]>;
 export declare const getUserById: (id: string) => Promise<{
-    createdAt: Date;
-    email: string;
-    id: string;
-    isDeleted: boolean;
     name: string;
+    id: string;
+    email: string;
     role: import("@prisma/client").$Enums.Role;
+    isDeleted: boolean;
+    createdAt: Date;
     updatedAt: Date;
 }>;
 export declare const updateUser: (id: string, data: {
     name?: string;
     role?: Role;
 }) => Promise<{
-    createdAt: Date;
-    email: string;
-    id: string;
-    isDeleted: boolean;
     name: string;
+    id: string;
+    email: string;
     role: import("@prisma/client").$Enums.Role;
+    isDeleted: boolean;
+    createdAt: Date;
     updatedAt: Date;
 }>;
 export declare const deleteUser: (id: string) => Promise<{
-    email: string;
-    id: string;
-    isDeleted: boolean;
     name: string;
+    id: string;
+    email: string;
     role: import("@prisma/client").$Enums.Role;
+    isDeleted: boolean;
 }>;
 export declare const getAdminStats: () => Promise<{
     totalUsers: number;

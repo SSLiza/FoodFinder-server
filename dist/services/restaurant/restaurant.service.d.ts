@@ -35,60 +35,60 @@ export interface GetRestaurantsQuery {
 }
 export declare const createRestaurant: (data: CreateRestaurantDTO, ownerId?: string) => Promise<{
     category: {
-        id: string;
         name: string;
-        description: string | null;
-        image: string | null;
+        id: string;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        description: string | null;
+        image: string | null;
     };
 } & {
-    id: string;
     name: string;
+    id: string;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+    rating: number;
+    status: import("@prisma/client").$Enums.RestaurantStatus;
     description: string | null;
     address: string;
     phone: string | null;
     image: string | null;
-    rating: number;
     totalReviews: number;
     priceRange: string | null;
-    status: import("@prisma/client").$Enums.RestaurantStatus;
-    isDeleted: boolean;
-    createdAt: Date;
-    updatedAt: Date;
     categoryId: string;
     ownerId: string | null;
 }>;
 export declare const getRestaurants: (options: GetRestaurantsQuery) => Promise<{
     data: ({
-        _count: {
-            foods: number;
-            reviews: number;
-        };
         category: {
-            id: string;
             name: string;
-            description: string | null;
-            image: string | null;
+            id: string;
             isDeleted: boolean;
             createdAt: Date;
             updatedAt: Date;
+            description: string | null;
+            image: string | null;
+        };
+        _count: {
+            reviews: number;
+            foods: number;
         };
     } & {
-        id: string;
         name: string;
+        id: string;
+        isDeleted: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        rating: number;
+        status: import("@prisma/client").$Enums.RestaurantStatus;
         description: string | null;
         address: string;
         phone: string | null;
         image: string | null;
-        rating: number;
         totalReviews: number;
         priceRange: string | null;
-        status: import("@prisma/client").$Enums.RestaurantStatus;
-        isDeleted: boolean;
-        createdAt: Date;
-        updatedAt: Date;
         categoryId: string;
         ownerId: string | null;
     })[];
@@ -100,136 +100,136 @@ export declare const getRestaurants: (options: GetRestaurantsQuery) => Promise<{
     };
 }>;
 export declare const getRestaurantById: (id: string, isAdmin?: boolean) => Promise<{
-    _count: {
-        favorites: number;
-    };
     category: {
-        id: string;
         name: string;
-        description: string | null;
-        image: string | null;
+        id: string;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        description: string | null;
+        image: string | null;
     };
-    foods: {
-        id: string;
-        name: string;
-        description: string | null;
-        price: number;
-        image: string | null;
-        isDeleted: boolean;
-        createdAt: Date;
-        updatedAt: Date;
-        restaurantId: string;
-    }[];
-    owner: {
-        email: string;
-        id: string;
-        name: string;
-        role: import("@prisma/client").$Enums.Role;
-    } | null;
     reviews: ({
         user: {
-            id: string;
             name: string;
+            id: string;
         };
     } & {
         id: string;
-        rating: number;
-        comment: string | null;
-        status: import("@prisma/client").$Enums.ReviewStatus;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        rating: number;
+        comment: string | null;
+        status: import("@prisma/client").$Enums.ReviewStatus;
         userId: string;
         restaurantId: string;
     })[];
+    _count: {
+        favorites: number;
+    };
+    owner: {
+        name: string;
+        id: string;
+        email: string;
+        role: import("@prisma/client").$Enums.Role;
+    } | null;
+    foods: {
+        name: string;
+        id: string;
+        isDeleted: boolean;
+        createdAt: Date;
+        updatedAt: Date;
+        restaurantId: string;
+        description: string | null;
+        image: string | null;
+        price: number;
+    }[];
 } & {
-    id: string;
     name: string;
+    id: string;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+    rating: number;
+    status: import("@prisma/client").$Enums.RestaurantStatus;
     description: string | null;
     address: string;
     phone: string | null;
     image: string | null;
-    rating: number;
     totalReviews: number;
     priceRange: string | null;
-    status: import("@prisma/client").$Enums.RestaurantStatus;
-    isDeleted: boolean;
-    createdAt: Date;
-    updatedAt: Date;
     categoryId: string;
     ownerId: string | null;
 }>;
 export declare const updateRestaurant: (id: string, data: UpdateRestaurantDTO) => Promise<{
     category: {
-        id: string;
         name: string;
-        description: string | null;
-        image: string | null;
+        id: string;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        description: string | null;
+        image: string | null;
     };
 } & {
-    id: string;
     name: string;
+    id: string;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+    rating: number;
+    status: import("@prisma/client").$Enums.RestaurantStatus;
     description: string | null;
     address: string;
     phone: string | null;
     image: string | null;
-    rating: number;
     totalReviews: number;
     priceRange: string | null;
-    status: import("@prisma/client").$Enums.RestaurantStatus;
-    isDeleted: boolean;
-    createdAt: Date;
-    updatedAt: Date;
     categoryId: string;
     ownerId: string | null;
 }>;
 export declare const deleteRestaurant: (id: string) => Promise<{
-    id: string;
     name: string;
+    id: string;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+    rating: number;
+    status: import("@prisma/client").$Enums.RestaurantStatus;
     description: string | null;
     address: string;
     phone: string | null;
     image: string | null;
-    rating: number;
     totalReviews: number;
     priceRange: string | null;
-    status: import("@prisma/client").$Enums.RestaurantStatus;
-    isDeleted: boolean;
-    createdAt: Date;
-    updatedAt: Date;
     categoryId: string;
     ownerId: string | null;
 }>;
 export declare const approveOrRejectRestaurant: (id: string, status: RestaurantStatus) => Promise<{
     category: {
-        id: string;
         name: string;
-        description: string | null;
-        image: string | null;
+        id: string;
         isDeleted: boolean;
         createdAt: Date;
         updatedAt: Date;
+        description: string | null;
+        image: string | null;
     };
 } & {
-    id: string;
     name: string;
+    id: string;
+    isDeleted: boolean;
+    createdAt: Date;
+    updatedAt: Date;
+    rating: number;
+    status: import("@prisma/client").$Enums.RestaurantStatus;
     description: string | null;
     address: string;
     phone: string | null;
     image: string | null;
-    rating: number;
     totalReviews: number;
     priceRange: string | null;
-    status: import("@prisma/client").$Enums.RestaurantStatus;
-    isDeleted: boolean;
-    createdAt: Date;
-    updatedAt: Date;
     categoryId: string;
     ownerId: string | null;
 }>;

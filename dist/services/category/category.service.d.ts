@@ -9,56 +9,56 @@ export interface UpdateCategoryDTO {
     image?: string;
 }
 export declare const createCategory: (data: CreateCategoryDTO) => Promise<{
-    id: string;
     name: string;
-    description: string | null;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    description: string | null;
+    image: string | null;
 }>;
 export declare const getCategories: (search?: string, includeDeleted?: boolean) => Promise<({
     _count: {
         restaurants: number;
     };
 } & {
-    id: string;
     name: string;
-    description: string | null;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    description: string | null;
+    image: string | null;
 })[]>;
 export declare const getCategoryById: (id: string, includeDeleted?: boolean) => Promise<{
     _count: {
         restaurants: number;
     };
 } & {
-    id: string;
     name: string;
-    description: string | null;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    description: string | null;
+    image: string | null;
 }>;
 export declare const updateCategory: (id: string, data: UpdateCategoryDTO) => Promise<{
-    id: string;
     name: string;
-    description: string | null;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    description: string | null;
+    image: string | null;
 }>;
 export declare const deleteCategory: (id: string) => Promise<{
-    id: string;
     name: string;
-    description: string | null;
-    image: string | null;
+    id: string;
     isDeleted: boolean;
     createdAt: Date;
     updatedAt: Date;
+    description: string | null;
+    image: string | null;
 }>;
 //# sourceMappingURL=category.service.d.ts.map
